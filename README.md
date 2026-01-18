@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Spring Boot<br>👯 I’m looking to collaborate on any Full-Stack Projects<br>🤝 I’m looking for help with building websites and even Ai agents<br>🌱 I’m currently learning Spring Boot and Next.js<br>⚡ I like to build AI agents
+👯 I’m looking to collaborate on any Full-Stack Projects<br>🤝 I’m looking for help with building websites and even Ai agents<br>🌱 I’m currently learning Spring Boot and Next.js<br>⚡ I like to build AI agents
 
 
 ## 🌐 Socials:
